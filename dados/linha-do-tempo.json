@@ -1,0 +1,50 @@
+{
+  "_schema": {
+    "linha-do-tempo": "eventos com apenas fatos verificados (datas de certificados do certificados.json e o PCCT de 2025)",
+    "evento": { "data": "texto legível", "titulo": "marco", "descricao": "detalhe", "tipo": "formacao | certificacao | pesquisa | projeto" }
+  },
+  "eventos": [
+    {
+      "data": "Dezembro de 2023",
+      "titulo": "Início da jornada DIO",
+      "descricao": "Primeiros certificados emitidos: \"Bootcamps DIO: Educação Gratuita e Empregabilidade Juntas\" (25/12/2023) e a sequência de cursos introdutórios.",
+      "tipo": "certificacao"
+    },
+    {
+      "data": "Dezembro de 2023",
+      "titulo": "Formação Cybersecurity Specialist (DIO)",
+      "descricao": "Conclusão avaliada em 28/12/2023 — certificado disponível no catálogo portfolio-completo.",
+      "tipo": "certificacao"
+    },
+    {
+      "data": "Dezembro de 2023",
+      "titulo": "Primeiros cursos de TypeScript e Azure",
+      "descricao": "\"Introdução ao TypeScript\" (28/12/2023) e \"Conhecendo a Plataforma Azure Cloud e Azure DevOps\" (31/12/2023), ambos pela DIO.",
+      "tipo": "certificacao"
+    },
+    {
+      "data": "2024",
+      "titulo": "Certificações complementares",
+      "descricao": "263 certificados de origem \"Cursos\" (Intelbras, IFRS, Udemy, Rocketseat, Fundação Estudar, DESEC e outros) catalogados com hash SHA-256 no portfolio-completo.",
+      "tipo": "certificacao"
+    },
+    {
+      "data": "2025",
+      "titulo": "PCCT — IFAM Campus Maués",
+      "descricao": "Conclusão do Técnico em Informática Integrado com a pesquisa \"Otimização do Gerenciamento de Ambientes de TI em Instituições de Ensino com NixOS e Nix Flakes\" — redução de 85,7% no tempo de provisionamento (840 → 120 min).",
+      "tipo": "pesquisa"
+    },
+    {
+      "data": "2025",
+      "titulo": "projeto-nix publicado (MIT)",
+      "descricao": "Implementação da infraestrutura do laboratório em NixOS + Nix Flakes, descrita no Apêndice A do PCCT (10 máquinas, 12 perfis por disciplina, scripts de automação).",
+      "tipo": "projeto"
+    },
+    {
+      "data": "2026",
+      "titulo": "Consolidação do GitHub em 4 repositórios",
+      "descricao": "Vitrine organizada em: perfil, blog, portfolio-template e microsite da pesquisa — com portfolio-dio como instância e portfolio-completo hospedando os PDFs.",
+      "tipo": "projeto"
+    }
+  ]
+}

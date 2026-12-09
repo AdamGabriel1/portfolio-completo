@@ -1,0 +1,35 @@
+{
+  "_schema": {
+    "skills": "grupos temáticos; cada grupo tem lista de {nome, contexto} — contexto descreve onde a skill foi aplicada (fonte: PCCT e perfil)",
+    "grupo": { "nome": "título do grupo", "itens": "lista de skills" }
+  },
+  "grupos": [
+    {
+      "nome": "Sistemas & Nix",
+      "itens": [
+        { "nome": "NixOS", "contexto": "sistema do laboratório no PCCT: gerações, rollback e perfis declarativos" },
+        { "nome": "Nix Flakes", "contexto": "estrutura do projeto-nix: flake.nix para 10 máquinas e 12 perfis por disciplina" },
+        { "nome": "Linux", "contexto": "uso diário em Arch/CachyOS e comparação com Fedora, Zorin, Mint e BigCommunity no PCCT" },
+        { "nome": "Shell/Bash", "contexto": "scripts de automação do laboratório (nixos-update, backup-nix, gitup e outros)" }
+      ]
+    },
+    {
+      "nome": "DevOps & Ferramentas",
+      "itens": [
+        { "nome": "IaC", "contexto": "infrastructure as code aplicada a laboratórios educacionais (PCCT, cap. 4)" },
+        { "nome": "DevOps", "contexto": "pipeline de configuração via Git, com commits, validação e distribuição às máquinas" },
+        { "nome": "Git", "contexto": "versionamento da infraestrutura e dos projetos; rastreabilidade e colaboração" }
+      ]
+    },
+    {
+      "nome": "Programação",
+      "itens": [
+        { "nome": "Python", "contexto": "projetos do monorepo python-apps e ferramentas de catálogo de certificados" },
+        { "nome": "Go", "contexto": "CLIs (go-devtools) e serviços web (go-web-services)" },
+        { "nome": "Rust", "contexto": "ferramentas de terminal (rust-terminal-tools) e monitor de sistema com GTK4" },
+        { "nome": "TypeScript", "contexto": "frontends full stack; base da formação em TypeScript da DIO" },
+        { "nome": "HTML/CSS/JS", "contexto": "sites estáticos: blog, portfólio e microsite da pesquisa, sem framework e sem build" }
+      ]
+    }
+  ]
+}

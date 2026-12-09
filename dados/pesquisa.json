@@ -1,0 +1,83 @@
+{
+  "_schema": {
+    "pesquisa": {
+      "titulo": "título completo do PCCT",
+      "autores": "lista na ordem da capa",
+      "orientador": "orientador do trabalho",
+      "instituicao": "instituição e curso",
+      "ano": "ano de conclusão",
+      "resumo": "resumo em português (1 parágrafo, redação do PDF com metodologia reescrita)",
+      "abstract": "abstract em inglês (texto do PDF)",
+      "palavrasChave": "palavras-chave PT",
+      "keywords": "keywords EN",
+      "metodologia": "bullets da seção 5",
+      "reducoes": "porcentagens corrigidas, cada uma com o cálculo ao lado",
+      "tabela3": "tempos de provisionamento (minutos)",
+      "tabela4": "comandos manuais por distribuição",
+      "tabela5": "impacto operacional (intervalos preservados)",
+      "links": "microsite, projeto-nix e PDF"
+    }
+  },
+  "titulo": "Otimização do Gerenciamento de Ambientes de TI em Instituições de Ensino com NixOS e Nix Flakes",
+  "autores": [
+    "Adam Gabriel Garcia de Souza",
+    "João Eduardo dos Santos Monteiro",
+    "Samuel Kauã Pinheiro dos Santos"
+  ],
+  "orientador": "Prof. Dr. Yuri Freitas Assayag",
+  "instituicao": "IFAM — Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, Campus Maués",
+  "curso": "Técnico em Informática de Nível Médio na Forma Integrada",
+  "ano": 2025,
+  "resumo": "Este projeto de conclusão de curso técnico propõe uma solução para os desafios de gerenciamento de infraestrutura de TI em instituições de ensino, como o IFAM Campus Maués. A manutenção de sistemas operacionais Linux convencionais é onerosa em tempo e propensa a inconsistências (configuration drift), problemas de dependência e dificuldade de reversão de alterações. O projeto adota o NixOS e o Nix Flakes como tecnologias que permitem uma gestão de infraestrutura declarativa e totalmente reproduzível: todo o estado do sistema é definido em configurações centralizadas, assegurando reprodução fiel entre máquinas e rollback instantâneo. A metodologia adotada foi um estudo de caso exploratório com medições de tempo (o PDF original classifica o estudo como \"qualitativa e exploratória\"; a redação aqui foi corrigida para refletir as medições apresentadas). Os resultados mostram que o NixOS e os Nix Flakes podem melhorar significativamente a padronização, a eficiência operacional e a confiabilidade da infraestrutura de TI educacional.",
+  "abstract": "This technical course conclusion project proposes an innovative solution to the challenges of managing Information Technology (IT) infrastructure in educational institutions, focusing on IFAM Campus Maués. Currently, the maintenance of conventional Linux operating systems is time-consuming and prone to inconsistencies (configuration drift), dependency issues, and difficulty in reversing changes. To address these challenges, this project adopts NixOS (an operating system) and Nix Flakes (a configuration manager) as technologies that enable declarative and fully reproducible infrastructure management. This approach allows the entire system state to be defined in centralized configurations, ensuring faithful reproduction across machines and the capability for instant rollback. The adopted methodology is a case study with time measurements. The results show that NixOS and Nix Flakes can significantly improve the standardization, operational efficiency, and reliability of educational IT infrastructure.",
+  "palavrasChave": ["NixOS", "Nix Flakes", "Gerenciamento Declarativo de Configuração", "Reprodutibilidade"],
+  "keywords": ["NixOS", "Nix Flakes", "Declarative Configuration Management", "Infrastructure as Code", "Reproducibility"],
+  "metodologia": [
+    "Estudo de caso exploratório com medições de tempo, conduzido em condições reais de operação; os pesquisadores atuaram como administradores de sistema",
+    "Ambiente experimental: seis máquinas fisicamente idênticas — Intel Core i5-2400 @ 3.10GHz, 4 GB DDR3, HDD 300 GB, Intel HD Graphics 2000 (Tabela 1)",
+    "Protocolo em três fases (instalação, pós-instalação, configuração específica), com 5 ciclos completos por distribuição (Tabela 2)",
+    "Métricas coletadas: tempo total e por fase, número de comandos manuais, número de intervenções humanas e complexidade percebida",
+    "Distribuições comparadas: NixOS 25.05 (Warbler), Fedora 42, Zorin OS 17.3, Linux Mint 22.2 e BigCommunity"
+  ],
+  "reducoes": [
+    { "rotulo": "Contra o Fedora 42", "calculo": "(240 − 120) / 240", "valor": "redução de 50,0% no tempo" },
+    { "rotulo": "Contra o Linux Mint 22.2", "calculo": "(270 − 120) / 270", "valor": "redução de 55,6% no tempo" },
+    { "rotulo": "Contra a média das distribuições tradicionais (277,5 min)", "calculo": "(277,5 − 120) / 277,5", "valor": "redução de 56,8% no tempo" },
+    { "rotulo": "Contra o processo manual de 14 h (840 min)", "calculo": "(840 − 120) / 840", "valor": "redução de 85,7% no tempo" }
+  ],
+  "tabela3": {
+    "legenda": "Comparativo de Tempos de Provisionamento (minutos) — instalação + pós-instalação + configuração",
+    "linhas": [
+      { "distribuicao": "NixOS 25.05", "instalacao": 15, "posInstalacao": 30, "configuracao": 75, "total": 120 },
+      { "distribuicao": "Fedora 42", "instalacao": 25, "posInstalacao": 45, "configuracao": 170, "total": 240 },
+      { "distribuicao": "Zorin OS 17.3", "instalacao": 30, "posInstalacao": 60, "configuracao": 210, "total": 300 },
+      { "distribuicao": "Linux Mint 22.2", "instalacao": 28, "posInstalacao": 50, "configuracao": 192, "total": 270 },
+      { "distribuicao": "BigCommunity", "instalacao": 35, "posInstalacao": 40, "configuracao": 225, "total": 300 }
+    ]
+  },
+  "tabela4": {
+    "legenda": "Complexidade de Configuração — Intervenção Manual Necessária",
+    "linhas": [
+      { "distribuicao": "NixOS", "comandos": "2 comandos (nixos-rebuild switch)" },
+      { "distribuicao": "Fedora", "comandos": "12 comandos (repositórios RPM Fusion, DNF groups)" },
+      { "distribuicao": "Zorin OS", "comandos": "16 comandos (PPAs, apt, configurações manuais)" },
+      { "distribuicao": "Linux Mint", "comandos": "15 comandos (PPAs, apt, configurações manuais)" },
+      { "distribuicao": "BigCommunity", "comandos": "22 comandos (scripts AUR-like, dependências)" }
+    ]
+  },
+  "tabela5": {
+    "legenda": "Impacto Operacional da Adoção do NixOS",
+    "linhas": [
+      { "item": "Tempo total de provisionamento", "tradicional": "14 horas", "nixos": "2 horas" },
+      { "item": "Comandos manuais necessários", "tradicional": "15–22", "nixos": "2" },
+      { "item": "Intervenções humanas", "tradicional": "25–35", "nixos": "3–5" },
+      { "item": "Consistência entre máquinas", "tradicional": "70–80%", "nixos": "100%" },
+      { "item": "Tempo de recuperação de falhas", "tradicional": "3+ horas", "nixos": "5–10 minutos" }
+    ]
+  },
+  "links": [
+    { "rotulo": "Microsite da pesquisa", "url": "https://adamgabriel1.github.io/projeto-nix-showcase/" },
+    { "rotulo": "Repositório projeto-nix", "url": "https://github.com/AdamGabriel1/projeto-nix" },
+    { "rotulo": "PDF do PCCT (hospedado no microsite)", "url": "https://adamgabriel1.github.io/projeto-nix-showcase/pdf/PCCT-Versao-Final.pdf" }
+  ]
+}

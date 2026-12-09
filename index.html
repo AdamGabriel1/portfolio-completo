@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adam Gabriel Garcia de Souza — Portfólio</title>
+  <meta name="description" content="Portfólio de Adam Gabriel Garcia de Souza: pesquisa NixOS e Nix Flakes no IFAM Campus Maués, projetos, linha do tempo, skills e 635 certificados.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f7">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0d0f">
+  <meta property="og:title" content="Adam Gabriel Garcia de Souza — Portfólio">
+  <meta property="og:description" content="Pesquisa NixOS/Nix Flakes, projetos, skills e certificações.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adamgabriel1.github.io/portfolio-completo/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23007AFF'/%3E%3Ctext x='16' y='21' font-size='13' font-family='sans-serif' fill='white' text-anchor='middle'%3EAG%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Evita flash de tema errado: aplica o tema salvo antes do primeiro paint */
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('tema-preferido'); } catch (e) {}
+      if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="logo" aria-hidden="true">AG</span>Adam Gabriel</a>
+      <nav class="nav-links" aria-label="Navegação de seções">
+        <a href="#sobre">Sobre</a>
+        <a href="#pesquisa">Pesquisa</a>
+        <a href="#linha-do-tempo">Linha do tempo</a>
+        <a href="#skills">Skills</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#certificacoes">Certificações</a>
+        <a href="https://github.com/AdamGabriel1" rel="noopener">GitHub</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Ativar tema escuro">☾</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero container">
+      <h1>Adam Gabriel Garcia de Souza</h1>
+      <p>Desenvolvedor full stack · Técnico em Informática pelo IFAM Campus Maués ·
+        Pesquisa em NixOS e Infraestrutura como Código para laboratórios de ensino</p>
+      <p class="post-meta" style="margin-top: 16px;">
+        <a class="btn btn-primary" href="https://adamgabriel1.github.io/projeto-nix-showcase/">Microsite da pesquisa</a>
+        <a class="btn btn-ghost" href="https://adamgabriel1.github.io/blog/">Blog</a>
+      </p>
+    </section>
+
+    <div id="secoes" class="container">
+      <noscript><p>Este site renderiza as seções com JavaScript (dados em JSON). Ative o JavaScript ou sirva com <code>python3 -m http.server</code>.</p></noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Adam Gabriel Garcia de Souza · template expansível (<a href="https://github.com/AdamGabriel1/portfolio-completo" rel="noopener">código-fonte</a>)</span>
+      <span><a href="https://adamgabriel1.github.io/blog/">Blog</a> · <a href="https://adamgabriel1.github.io/projeto-nix-showcase/">Pesquisa</a> · <a href="https://adamgabriel1.github.io/portfolio-completo/">Certificados</a></span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

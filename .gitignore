@@ -1,0 +1,18 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Arquivos temporários
+*.tmp
+*.bak
+
+# Nunca versionar PDFs de certificados aqui: eles vivem no portfolio-completo
+assets/*.pdf
+*.pdf
+reports/
+.team/

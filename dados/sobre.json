@@ -1,0 +1,28 @@
+{
+  "_schema": {
+    "sobre": {
+      "nome": "nome completo",
+      "cargo_atual": "campo opcional; [PREENCHER] enquanto não houver cargo público",
+      "localizacao": "campo opcional; [PREENCHER] enquanto não confirmado",
+      "paragrafos": "biografia apenas com fatos verificados nos zips e no PCCT",
+      "links": "lista {rotulo, url} com contato público e sites"
+    }
+  },
+  "nome": "Adam Gabriel Garcia de Souza",
+  "cargo_atual": "[PREENCHER]",
+  "localizacao": "[PREENCHER]",
+  "formacao": "Técnico em Informática de Nível Médio na Forma Integrada — IFAM Campus Maués (2025)",
+  "paragrafos": [
+    "Sou Adam Gabriel Garcia de Souza, técnico em Informática formado pelo IFAM Campus Maués (2025), onde escrevi o Projeto de Conclusão de Curso \"Otimização do Gerenciamento de Ambientes de TI em Instituições de Ensino com NixOS e Nix Flakes\" junto com João Eduardo dos Santos Monteiro e Samuel Kauã Pinheiro dos Santos, com orientação do Prof. Dr. Yuri Freitas Assayag. O trabalho aplicou Infraestrutura como Código ao laboratório do campus e mediu uma redução de 85,7% no tempo de provisionamento (de 840 min no processo manual para 120 min com NixOS).",
+    "Como desenvolvedor full stack, trabalho com Python, TypeScript, Go e Linux: aplicações web, APIs REST e ferramentas de desenvolvimento. No sistema, sou entusiasta de Arch Linux e NixOS — automatizo o que for repetitivo, geralmente com Bash ou Python. Estudo compiladores e linguagens de programação, segurança e práticas Cloud Native.",
+    "Hoje meu GitHub é organizado em torno de quatro produtos: o perfil (esta porta de entrada), o blog sobre IaC e DevOps na educação, o portfólio-template que você está vendo e o microsite da pesquisa — com projeto-nix, portfolio-dio e portfolio-completo como repos de apoio."
+  ],
+  "links": [
+    { "rotulo": "GitHub", "url": "https://github.com/AdamGabriel1" },
+    { "rotulo": "LinkedIn", "url": "https://www.linkedin.com/in/adam-gabriel-b9479b2a6/" },
+    { "rotulo": "E-mail público", "url": "mailto:adamgabriel289@gmail.com" },
+    { "rotulo": "Blog", "url": "https://adamgabriel1.github.io/blog/" },
+    { "rotulo": "Microsite da pesquisa", "url": "https://adamgabriel1.github.io/projeto-nix-showcase/" },
+    { "rotulo": "Catálogo de certificados", "url": "https://adamgabriel1.github.io/portfolio-completo/" }
+  ]
+}

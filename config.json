@@ -1,0 +1,20 @@
+{
+  "_schema": {
+    "config": {
+      "instancia": "nome da instância (ex.: principal, portfolio-dio)",
+      "titulo": "título da aba do navegador",
+      "secoes": "array que liga/desliga e ordena os blocos do site; cada seção carrega dados/<id>.json",
+      "secao": { "id": "sobre | pesquisa | linha-do-tempo | skills | projetos | certificacoes", "ativo": "true para renderizar", "filtroOrigem": "opcional e exclusivo da seção certificacoes: restringe a uma origem (ex.: 'DIO' na instância portfolio-dio)", "itensPorPagina": "opcional; padrão 24" }
+    }
+  },
+  "instancia": "principal",
+  "titulo": "Adam Gabriel Garcia de Souza — Portfólio",
+  "secoes": [
+    { "id": "sobre", "ativo": true },
+    { "id": "pesquisa", "ativo": true },
+    { "id": "linha-do-tempo", "ativo": true },
+    { "id": "skills", "ativo": true },
+    { "id": "projetos", "ativo": true },
+    { "id": "certificacoes", "ativo": true, "filtroOrigem": null, "itensPorPagina": 24 }
+  ]
+}

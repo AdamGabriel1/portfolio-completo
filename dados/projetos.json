@@ -1,0 +1,78 @@
+{
+  "_schema": {
+    "projetos": "lista {nome, descricao, stack[], link, destaque} — sem API do GitHub, atualizado à mão",
+    "secao": "cada objeto é um card; destaque: true para exibir em primeiro"
+  },
+  "projetos": [
+    {
+      "nome": "projeto-nix-showcase",
+      "descricao": "Microsite da pesquisa (PCCT): contexto, objetivos, metodologia, arquitetura, resultados com gráfico comparativo e galeria do laboratório, mais o PDF do trabalho.",
+      "stack": ["HTML", "CSS", "JavaScript", "SVG"],
+      "link": "https://adamgabriel1.github.io/projeto-nix-showcase/",
+      "destaque": true
+    },
+    {
+      "nome": "blog",
+      "descricao": "Blog estático em português sobre IaC, NixOS e DevOps na educação — seis posts fiéis ao PCCT, com RSS e tema claro/escuro.",
+      "stack": ["HTML", "CSS", "JavaScript", "Markdown"],
+      "link": "https://adamgabriel1.github.io/blog/",
+      "destaque": true
+    },
+    {
+      "nome": "portfolio",
+      "descricao": "Este site: template expansível de portfólio com config.json ligando/desligando seções e dados em JSON por seção.",
+      "stack": ["HTML", "CSS", "JavaScript", "JSON"],
+      "link": "https://adamgabriel1.github.io/portfolio-completo/",
+      "destaque": true
+    },
+    {
+      "nome": "projeto-nix",
+      "descricao": "Infraestrutura como código dos laboratórios com NixOS e Nix Flakes — implementação do PCCT, descrita no Apêndice A, sob licença MIT.",
+      "stack": ["NixOS", "Nix", "Bash", "Git"],
+      "link": "https://github.com/AdamGabriel1/projeto-nix",
+      "destaque": true
+    },
+    {
+      "nome": "portfolio-dio",
+      "descricao": "Instância do template do portfólio focada nos 365 certificados da DIO.",
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "link": "https://github.com/AdamGabriel1/portfolio-dio",
+      "destaque": false
+    },
+    {
+      "nome": "portfolio-completo",
+      "descricao": "Catálogo de 635 certificados (DIO, Cursos, Escola) — hospeda os PDFs linkados por este portfólio, sem duplicação.",
+      "stack": ["HTML", "CSS", "JavaScript", "JSON"],
+      "link": "https://github.com/AdamGabriel1/portfolio-completo",
+      "destaque": false
+    },
+    {
+      "nome": "rust-terminal-tools (monorepo)",
+      "descricao": "8 ferramentas de terminal em Rust: editor TUI, Git, SQL sobre CSV, Pomodoro, snippets e mais.",
+      "stack": ["Rust", "TUI"],
+      "link": "https://github.com/AdamGabriel1/rust-terminal-tools",
+      "destaque": false
+    },
+    {
+      "nome": "go-devtools (monorepo)",
+      "descricao": "6 CLIs em Go: dotfiles, .env criptografado, logs, migrações SQLite e mais.",
+      "stack": ["Go", "CLI"],
+      "link": "https://github.com/AdamGabriel1/go-devtools",
+      "destaque": false
+    },
+    {
+      "nome": "go-web-services (monorepo)",
+      "descricao": "5 serviços em Go: gateway de API, encurtador de URLs, marketplace local, gerador de backends e diário de estudos.",
+      "stack": ["Go", "APIs"],
+      "link": "https://github.com/AdamGabriel1/go-web-services",
+      "destaque": false
+    },
+    {
+      "nome": "python-apps (monorepo)",
+      "descricao": "7 projetos em Python: linguagem Flow, agenda, gastos, clima, SQL e estoque.",
+      "stack": ["Python"],
+      "link": "https://github.com/AdamGabriel1/python-apps",
+      "destaque": false
+    }
+  ]
+}
